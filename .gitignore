@@ -1,2 +1,10 @@
 drone_probe_report.txt
 .claude/
+frame_*.jpg
+drone_video_report.txt
+.gradle/
+build/
+local.properties
+*.apk
+.idea/
+logs/
